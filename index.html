@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Catalogo Online – Lotto 112 | De signis Zodiaci et eorum inclinationibus</title>
+  <meta name="description" content="Catalogo antiquario online. Lotto 112: De signis Zodiaci et eorum inclinationibus (Italia settentrionale, fine XV secolo)." />
+  <style>
+    :root{
+      --bg:#f6f7f8;
+      --card:#ffffff;
+      --ink:#1a1d21;
+      --muted:#6b7280;
+      --line:#e6e8eb;
+      --accent:#0f62fe;
+      --accent2:#0a3ea8;
+      --chip:#eef2ff;
+      --warn:#fff7ed;
+      --shadow: 0 10px 30px rgba(0,0,0,.06);
+      --radius:14px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--ink);
+      font-family:var(--sans);
+      line-height:1.35;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .topbar{
+      background:#0b1220;
+      color:#e5e7eb;
+      font-size:13px;
+      padding:10px 16px;
+    }
+    .topbar .wrap{
+      max-width:1180px;
+      margin:0 auto;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px;
+      font-weight:650;
+      letter-spacing:.2px;
+    }
+    .logo{
+      width:28px;height:28px;border-radius:8px;
+      background:linear-gradient(135deg,#0f62fe,#22c55e);
+      display:inline-block;
+    }
+    .search{
+      flex:1;
+      display:flex;
+      justify-content:center;
+    }
+    .search input{
+      width:min(520px,100%);
+      padding:10px 12px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.15);
+      background:rgba(255,255,255,.06);
+      color:#fff;
+      outline:none;
+    }
+    .search input::placeholder{color:rgba(229,231,235,.7)}
+    .navlinks{
+      display:flex; gap:14px; white-space:nowrap;
+      opacity:.95;
+    }
+    .navlinks a{color:#e5e7eb}
+    .container{
+      max-width:1180px;
+      margin:18px auto 40px;
+      padding:0 16px;
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:18px;
+    }
+    @media (max-width: 980px){
+      .container{grid-template-columns:1fr}
+      .search{display:none}
+    }
+    .crumbs{
+      max-width:1180px;
+      margin:14px auto 0;
+      padding:0 16px;
+      font-size:13px;
+      color:var(--muted);
+    }
+    .crumbs span{margin:0 6px}
+    .card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+    }
+    .main{
+      padding:18px;
+    }
+    .title{
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:14px;
+    }
+    h1{
+      font-size:20px;
+      margin:0 0 6px;
+      letter-spacing:.1px;
+    }
+    .sub{
+      color:var(--muted);
+      font-size:13px;
+      margin:0;
+    }
+    .badge{
+      font-size:12px;
+      background:var(--chip);
+      color:#1f2a5a;
+      border:1px solid #dbe3ff;
+      padding:6px 10px;
+      border-radius:999px;
+      white-space:nowrap;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:16px;
+      margin-top:14px;
+    }
+    @media (max-width: 780px){
+      .grid{grid-template-columns:1fr}
+    }
+    figure{
+      margin:0;
+      border:1px solid var(--line);
+      border-radius:12px;
+      overflow:hidden;
+      background:#fff;
+    }
+    figure img{
+      display:block;
+      width:100%;
+      height:auto;
+    }
+    figcaption{
+      padding:10px 12px;
+      font-size:12px;
+      color:var(--muted);
+      border-top:1px solid var(--line);
+    }
+    .facts{
+      border:1px solid var(--line);
+      border-radius:12px;
+      padding:14px;
+      background:#fbfbfc;
+    }
+    .facts h2{
+      margin:0 0 10px;
+      font-size:14px;
+      letter-spacing:.2px;
+    }
+    dl{
+      margin:0;
+      display:grid;
+      grid-template-columns: 140px 1fr;
+      gap:10px 12px;
+      font-size:13px;
+    }
+    dt{color:var(--muted)}
+    dd{margin:0}
+    .pricebox{
+      margin-top:14px;
+      padding:12px;
+      border-radius:12px;
+      background:var(--warn);
+      border:1px solid #fed7aa;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+    }
+    .price{
+      font-size:18px;
+      font-weight:700;
+      letter-spacing:.2px;
+    }
+    .cta{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      margin-top:12px;
+    }
+    .btn{
+      padding:10px 12px;
+      border-radius:10px;
+      border:1px solid var(--line);
+      background:#fff;
+      cursor:pointer;
+      font-weight:600;
+      font-size:13px;
+    }
+    .btn.primary{
+      background:var(--accent);
+      border-color:var(--accent);
+      color:#fff;
+    }
+    .btn.primary:hover{background:var(--accent2)}
+    .btn:hover{filter:brightness(.98)}
+    .desc{
+      margin-top:16px;
+      padding-top:14px;
+      border-top:1px solid var(--line);
+    }
+    .desc h2{
+      font-size:15px; margin:0 0 8px;
+    }
+    .desc p{
+      margin:0 0 10px;
+      color:#2a2f36;
+      font-size:14px;
+    }
+    .aside{
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+    }
+    .aside .card{padding:14px}
+    .aside h3{
+      margin:0 0 10px;
+      font-size:13px;
+      letter-spacing:.2px;
+      color:#111827;
+    }
+    .ad{
+      border:1px dashed #cbd5e1;
+      border-radius:12px;
+      padding:12px;
+      background:linear-gradient(180deg,#ffffff, #f8fafc);
+    }
+    .ad .label{
+      font-size:11px;
+      color:#94a3b8;
+      text-transform:uppercase;
+      letter-spacing:.12em;
+      display:flex;
+      justify-content:space-between;
+      margin-bottom:10px;
+    }
+    .ad .box{
+      border:1px solid #e2e8f0;
+      border-radius:10px;
+      padding:10px;
+      background:#fff;
+    }
+    .ad .box strong{display:block; font-size:13px; margin-bottom:6px}
+    .ad .box p{margin:0; color:var(--muted); font-size:12px}
+    .related{
+      display:grid;
+      grid-template-columns:1fr;
+      gap:10px;
+    }
+    .relitem{
+      display:flex;
+      gap:10px;
+      padding:10px;
+      border:1px solid var(--line);
+      border-radius:12px;
+      background:#fff;
+    }
+    .thumb{
+      width:62px; height:62px; border-radius:10px;
+      border:1px solid var(--line);
+      background:linear-gradient(135deg,#e5e7eb,#f3f4f6);
+      flex:0 0 auto;
+    }
+    .relitem small{color:var(--muted)}
+    .footer{
+      max-width:1180px;
+      margin:0 auto 60px;
+      padding:0 16px;
+      color:var(--muted);
+      font-size:12px;
+    }
+    .cookie{
+      position:fixed;
+      left:16px; right:16px; bottom:16px;
+      max-width:1180px;
+      margin:0 auto;
+      background:#0b1220;
+      color:#e5e7eb;
+      border-radius:16px;
+      padding:12px 14px;
+      display:flex;
+      gap:12px;
+      align-items:center;
+      justify-content:space-between;
+      box-shadow:0 18px 40px rgba(0,0,0,.25);
+    }
+    .cookie p{margin:0; font-size:12px; color:rgba(229,231,235,.9)}
+    .cookie .btn{border-color:rgba(255,255,255,.15); background:rgba(255,255,255,.06); color:#fff}
+    .cookie .btn.primary{background:#22c55e; border-color:#22c55e; color:#0b1220}
+    .hide{display:none}
+    .meta{
+      margin-top:10px;
+      font-family:var(--mono);
+      font-size:12px;
+      color:#64748b;
+      background:#f1f5f9;
+      border:1px solid #e2e8f0;
+      border-radius:12px;
+      padding:10px;
+      overflow:auto;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <span class="logo" aria-hidden="true"></span>
+        <span>Studio Antiquario • Catalogo Online</span>
+      </div>
+      <div class="search">
+        <input type="search" placeholder="Cerca: incunaboli, pergamena, astrologia, ex libris…" aria-label="Cerca nel catalogo">
+      </div>
+      <div class="navlinks">
+        <a href="#">Cataloghi</a>
+        <a href="#">Lotti</a>
+        <a href="#">Condizioni</a>
+        <a href="#">Contatti</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="crumbs">
+    <a href="#">Home</a><span>›</span>
+    <a href="#">Catalogo 2026 / I</a><span>›</span>
+    <a href="#">Incunaboli</a><span>›</span>
+    <strong style="color:#111827">Lotto 112</strong>
+  </div>
+
+  <div class="container">
+    <!-- MAIN -->
+    <section class="card main">
+      <div class="title">
+        <div>
+          <h1>Lotto 112 — <em>De signis Zodiaci et eorum inclinationibus</em></h1>
+          <p class="sub">Anonimo • Italia settentrionale, fine XV secolo (ca. 1480–1490) • In-folio</p>
+        </div>
+        <div class="badge">Disponibile</div>
+      </div>
+
+      <div class="grid">
+        <figure>
+          <img src="8329EDEB-36BC-4317-BAB0-CD39F66382FA.jpeg"
+               alt="Pagina illustrata con testo latino e iniziale miniata; associazione dei segni zodiacali ad angeli e diavoli.">
+          <figcaption>Dettaglio interno: pagina con rubricature in rosso e cornice ornamentale.</figcaption>
+        </figure>
+
+        <div class="facts">
+          <h2>Dati principali</h2>
+          <dl>
+            <dt>Autore</dt><dd>Anonimo</dd>
+            <dt>Titolo</dt><dd><em>De signis Zodiaci et eorum inclinationibus</em></dd>
+            <dt>Luogo</dt><dd>Italia settentrionale (attrib.)</dd>
+            <dt>Data</dt><dd>ca. 1480–1490</dd>
+            <dt>Formato</dt><dd>In-folio piccolo</dd>
+            <dt>Collazione</dt><dd>[8], 96 carte</dd>
+            <dt>Supporto</dt><dd>Carta vergata; rubricature in rosso</dd>
+            <dt>Legatura</dt><dd>Pergamena floscia coeva (tracce di legacci)</dd>
+            <dt>Stato</dt><dd>Buono; bruniture e fioriture leggere</dd>
+            <dt>Rif.</dt><dd>Non riscontrato nei repertori principali (nota di catalogazione)</dd>
+          </dl>
+
+          <div class="pricebox" role="note" aria-label="Prezzo">
+            <div>
+              <div style="font-size:12px;color:#7c2d12;">Prezzo indicativo</div>
+              <div class="price">€ 19.500</div>
+            </div>
+            <div style="text-align:right;">
+              <div style="font-size:12px;color:#7c2d12;">Spedizione assicurata</div>
+              <div style="font-size:12px;color:#7c2d12;">Italia / UE</div>
+            </div>
+          </div>
+
+          <div class="cta">
+            <button class="btn primary" type="button">Richiedi informazioni</button>
+            <button class="btn" type="button">Aggiungi alla wishlist</button>
+            <button class="btn" type="button">Scarica PDF scheda</button>
+          </div>
+
+          <div class="meta" aria-label="Codice lotto">
+LOT: 112 • CAT: 2026/I • REF: INC-112-IT
+Aggiornato: 19/01/2026 09:40 (CET)
+          </div>
+        </div>
+      </div>
+
+      <div class="desc">
+        <h2>Descrizione</h2>
+        <p>
+          Trattato astrologico di ambito tardo-medievale, dedicato alla descrizione dei segni zodiacali e delle loro
+          influenze sull’indole. Il testo presenta una classificazione schematica dei segni secondo categorie morali
+          (angeli, diavoli, Satana), in brevi enunciati latini.
+        </p>
+        <p>
+          Edizione in carattere gotico con iniziali xilografiche; rubricature in rosso. L’impostazione concisa,
+          priva di commento esteso, suggerisce un uso pratico o mnemonico. Non si rilevano interventi correttivi evidenti.
+        </p>
+
+        <h2>Stato di conservazione</h2>
+        <p>
+          Esemplare in buone condizioni complessive: bruniture uniformi della carta, sporadiche fioriture;
+          minime abrasioni marginali. Legatura integra e stabile, con segni d’uso coerenti.
+        </p>
+
+        <h2>Provenienza</h2>
+        <p>Collezione privata europea (non documentata).</p>
+
+        <h2>Condizioni di vendita</h2>
+        <p>
+          Le descrizioni sono fornite a titolo informativo. Foto e scheda disponibili su richiesta.
+          Pagamento tramite bonifico; spedizione assicurata con imballo professionale.
+        </p>
+      </div>
+    </section>
+
+    <!-- ASIDE -->
+    <aside class="aside">
+      <div class="card ad" aria-label="Pubblicità">
+        <div class="label"><span>Annuncio</span><span>AdChoices</span></div>
+        <div class="box">
+          <strong>Restauro conservativo su carta antica</strong>
+          <p>Interventi minimali, documentazione fotografica, preventivo in 24h. Laboratorio certificato.</p>
+          <p style="margin-top:8px"><a href="#">Scopri i servizi</a></p>
+        </div>
+      </div>
+
+      <div class="card ad" aria-label="Pubblicità">
+        <div class="label"><span>Sponsorizzato</span><span>★</span></div>
+        <div class="box">
+          <strong>Custodie in pergamena e cofanetti su misura</strong>
+          <p>Protezione archivistica, materiali a norma, consegna rapida. Sconti per biblioteche.</p>
+          <p style="margin-top:8px"><a href="#">Richiedi un preventivo</a></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Oggetti correlati</h3>
+        <div class="related">
+          <div class="relitem">
+            <div class="thumb" aria-hidden="true"></div>
+            <div>
+              <div style="font-weight:650">Tractatus de tempore et caelestibus</div>
+              <small>Italia, XVI sec. • € 2.900</small>
+            </div>
+          </div>
+          <div class="relitem">
+            <div class="thumb" aria-hidden="true"></div>
+            <div>
+              <div style="font-weight:650">Calendarium perpetuum (manoscritto)</div>
+              <small>Francia, XV–XVI sec. • € 4.800</small>
+            </div>
+          </div>
+          <div class="relitem">
+            <div class="thumb" aria-hidden="true"></div>
+            <div>
+              <div style="font-weight:650">Compendio astrologico con xilografie</div>
+              <small>Germania, ca. 1520 • € 6.500</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card ad" aria-label="Pubblicità">
+        <div class="label"><span>Annuncio</span><span>Promo</span></div>
+        <div class="box">
+          <strong>Newsletter “Lotto della settimana”</strong>
+          <p>Selezione di libri antichi e rari. Niente spam (promettiamo, con la faccia seria).</p>
+          <p style="margin-top:8px"><a href="#">Iscriviti</a></p>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="footer">
+    <p>
+      © 2026 Studio Antiquario (demo) • P.IVA 00000000000 • Privacy • Cookie • Note legali
+    </p>
+    <p>
+      Le immagini sono a scopo dimostrativo. Per una scheda reale: descrizione completa, collatione verificata, filigrane e provenienza documentata.
+    </p>
+  </div>
+
+  <div id="cookie" class="cookie" role="dialog" aria-label="Cookie banner">
+    <p>
+      Usiamo cookie tecnici e (finti) “cookie di profilazione” per migliorare l’esperienza. Puoi accettare o gestire le preferenze.
+    </p>
+    <div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end;">
+      <button class="btn" type="button" onclick="hideCookie()">Gestisci</button>
+      <button class="btn primary" type="button" onclick="hideCookie()">Accetta</button>
+    </div>
+  </div>
+
+  <script>
+    function hideCookie(){
+      document.getElementById('cookie').classList.add('hide');
+    }
+  </script>
+</body>
+</html>
